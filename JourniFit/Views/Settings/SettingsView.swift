@@ -15,8 +15,11 @@ struct SettingsView: View {
                 Button { showImport = true } label: {
                     Label("Import", systemImage: "square.and.arrow.down")
                 }
+                NavigationLink { AppImportListView() } label: {
+                    Label("Import from specific app", systemImage: "apps.iphone")
+                }
             } footer: {
-                Text("Import a journi Fit routine or gym file, or workout history exported from another app (CSV). You can pick several files at once.")
+                Text("Import: a journi Fit routine or gym file, or workout history exported from another app (CSV). You can pick several files at once. Import from specific app: connect to an app, such as Hevy.")
             }
 
             // TEMPORARY: for testing only. Remove before the official App Store submit.
