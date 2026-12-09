@@ -17,6 +17,9 @@ struct HevyRoutineImportView: View {
                     SecureField("Hevy API key", text: $apiKey)
                         .textInputAutocapitalization(.never)
                         .autocorrectionDisabled()
+                    PasteButton(payloadType: String.self) { strings in
+                        if let key = strings.first { apiKey = key }
+                    }
                 } footer: {
                     Text("Needs Hevy Pro. Get your key at hevy.com > Settings > Developer. The key is used once and not saved.")
                 }
