@@ -5,7 +5,6 @@ import SwiftData
 struct SettingsView: View {
     @Environment(RoutineImporter.self) private var importer
     @State private var showImport = false
-    @State private var showHevyRoutines = false
     @Environment(\.modelContext) private var context
     @State private var confirm: CleanUp?
     @State private var done: String?
@@ -16,11 +15,11 @@ struct SettingsView: View {
                 Button { showImport = true } label: {
                     Label("Import", systemImage: "square.and.arrow.down")
                 }
-                Button { showHevyRoutines = true } label: {
-                    Label("Import routines from Hevy", systemImage: "list.bullet.rectangle")
+                NavigationLink { AppImportListView() } label: {
+                    Label("Import from specific app", systemImage: "apps.iphone")
                 }
             } footer: {
-                Text("Import a journi Fit routine or gym file, or workout history exported from another app (CSV). You can pick several files at once. Hevy routines need a Hevy API key (Hevy Pro).")
+                Text("Import: a journi Fit routine or gym file, or workout history exported from another app (CSV). You can pick several files at once. Import from specific app: connect to an app, such as Hevy.")
             }
 
             // TEMPORARY: for testing only. Remove before the official App Store submit.
@@ -53,7 +52,6 @@ struct SettingsView: View {
             Text(done ?? "")
         }
         .navigationTitle("Settings")
-        .sheet(isPresented: $showHevyRoutines) { HevyRoutineImportView() }
         .fileImporter(isPresented: $showImport,
                       allowedContentTypes: [.journiFitRoutine, .journiFitGym, .commaSeparatedText, .plainText],
                       allowsMultipleSelection: true) { result in
