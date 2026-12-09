@@ -1,7 +1,8 @@
 # TestFlight builds with GitHub Actions
 
-The workflow in `workflows/testflight.yml` archives journi Fit on a GitHub macOS runner,
-signs it with cloud-managed signing, and uploads it to TestFlight.
+The workflow in `workflows/testflight.yml` archives journi Fit on your own Mac
+(a GitHub self-hosted runner), signs it with cloud-managed signing, and uploads it to TestFlight.
+The Mac must be on and awake, with the runner running.
 
 ## One-time setup
 
@@ -17,6 +18,22 @@ signs it with cloud-managed signing, and uploads it to TestFlight.
    | `ASC_KEY_ID` | The Key ID |
    | `ASC_ISSUER_ID` | The Issuer ID |
    | `ASC_KEY_P8` | The whole text of the `.p8` file, including the BEGIN and END lines |
+
+## Set up your Mac as the runner
+
+1. In GitHub, open **Settings > Actions > Runners > New self-hosted runner**. Pick **macOS** and **ARM64**.
+2. In Terminal, run the commands GitHub shows, one by one. Put the runner in `~/actions-runner`,
+   outside the app's folder. Press Return to accept the default name and labels.
+3. Make it start on its own when you log in:
+
+   ```bash
+   cd ~/actions-runner && ./svc.sh install && ./svc.sh start
+   ```
+
+4. The runner shows as **Idle** on the Runners page.
+
+Safety: the repo is public. The workflow only starts from "Run workflow" or a tag, which only you
+can do, so pull requests from other people never run code on your Mac.
 
 ## Running it
 
