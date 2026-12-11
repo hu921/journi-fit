@@ -1,6 +1,6 @@
 name: TestFlight
 
-# Builds, archives and uploads journi Fit to TestFlight.
+# Builds, archives and uploads journipod Fit to TestFlight.
 # Run it from the Actions tab ("Run workflow"), or push a tag like v1.0-10.
 on:
   workflow_dispatch:
@@ -110,7 +110,7 @@ jobs:
       - name: Summary
         run: |
           VERSION=$(/usr/libexec/PlistBuddy -c "Print :ApplicationProperties:CFBundleShortVersionString" "$ARCHIVE_PATH/Info.plist")
-          echo "Uploaded journi Fit $VERSION (${{ steps.build.outputs.number }}) to TestFlight." >> "$GITHUB_STEP_SUMMARY"
+          echo "Uploaded journipod Fit $VERSION (${{ steps.build.outputs.number }}) to TestFlight." >> "$GITHUB_STEP_SUMMARY"
           echo "It shows in App Store Connect after Apple finishes processing (about 10 to 30 minutes)." >> "$GITHUB_STEP_SUMMARY"
 
       - name: Keep archive log

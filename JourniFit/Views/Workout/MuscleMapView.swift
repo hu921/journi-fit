@@ -101,7 +101,7 @@ struct BodyRegion {
     let rects: [CGRect]
 }
 
-/// Simple rounded shapes on a 100 × 200 grid, drawn in journi Fit's soft style.
+/// Simple rounded shapes on a 100 × 200 grid, drawn in journipod Fit's soft style.
 enum BodyFigure {
     static let skin = Color(hex: 0xF1E8DC)
     static let muscle = Color(hex: 0xE4D8C8)

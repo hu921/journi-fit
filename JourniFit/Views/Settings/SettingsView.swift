@@ -19,7 +19,7 @@ struct SettingsView: View {
                     Label("Import from specific app", systemImage: "apps.iphone")
                 }
             } footer: {
-                Text("Import: a journi Fit routine or gym file, or workout history exported from another app (CSV). You can pick several files at once. Import from specific app: connect to an app, such as Hevy.")
+                Text("Import: a journipod Fit routine or gym file, or workout history exported from another app (CSV). You can pick several files at once. Import from specific app: connect to an app, such as Hevy.")
             }
 
             // TEMPORARY: for testing only. Remove before the official App Store submit.
@@ -56,7 +56,7 @@ struct SettingsView: View {
                       allowedContentTypes: [.journiFitRoutine, .journiFitGym, .commaSeparatedText, .plainText],
                       allowsMultipleSelection: true) { result in
             guard case .success(let urls) = result else { return }
-            // journi Fit share files open in their own preview; CSV files import workout history.
+            // journipod Fit share files open in their own preview; CSV files import workout history.
             let shareFiles = urls.filter { ["journifit", "journigym"].contains($0.pathExtension.lowercased()) }
             let csvFiles = urls.filter { !shareFiles.contains($0) }
             if let first = shareFiles.first { importer.handle(url: first) }
