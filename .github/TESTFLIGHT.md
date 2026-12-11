@@ -1,6 +1,6 @@
 # TestFlight builds with GitHub Actions
 
-The workflow in `workflows/testflight.yml` archives journi Fit on your own Mac
+The workflow in `workflows/testflight.yml` archives journipod Fit on your own Mac
 (a GitHub self-hosted runner), signs it with cloud-managed signing, and uploads it to TestFlight.
 The Mac must be on and awake, with the runner running.
 

@@ -35,13 +35,13 @@ struct AboutView: View {
             // 4 and 5. Support and rating
             Section("Support") {
                 LinkRow(title: "Contact us", systemImage: "envelope.fill",
-                        url: AppInfo.supportEmail.flatMap { URL(string: "mailto:\($0)?subject=journi%20Fit%20\(AppInfo.version)") })
+                        url: AppInfo.supportEmail.flatMap { URL(string: "mailto:\($0)?subject=journipod%20Fit%20\(AppInfo.version)") })
                 LinkRow(title: "Rate on the App Store", systemImage: "star.fill", url: AppInfo.reviewURL)
             }
 
             // 8. More from journipod
             Section("More from journipod") {
-                LinkRow(title: "journi Diary", systemImage: "book.closed.fill", url: AppInfo.journiDiaryURL)
+                LinkRow(title: "journipod Diary", systemImage: "book.closed.fill", url: AppInfo.journipodDiaryURL)
             }
 
             // 6 and 2. Credits and copyright

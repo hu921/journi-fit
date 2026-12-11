@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// Front and back body figures. Muscles worked in a workout are filled in
-/// journi orange: darker means more sets. Main muscles count a full set,
+/// journipod orange: darker means more sets. Main muscles count a full set,
 /// helper muscles count half a set.
 struct MuscleMapView: View {
     let scores: [String: Double] // muscle name -> sets
@@ -101,7 +101,7 @@ struct BodyRegion {
     let rects: [CGRect]
 }
 
-/// Simple rounded shapes on a 100 × 200 grid, drawn in journi Fit's soft style.
+/// Simple rounded shapes on a 100 × 200 grid, drawn in journipod Fit's soft style.
 enum BodyFigure {
     static let skin = Color(hex: 0xF1E8DC)
     static let muscle = Color(hex: 0xE4D8C8)
