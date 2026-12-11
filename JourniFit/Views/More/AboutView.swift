@@ -41,7 +41,7 @@ struct AboutView: View {
 
             // 8. More from journipod
             Section("More from journipod") {
-                LinkRow(title: "journi Diary", systemImage: "book.closed.fill", url: AppInfo.journiDiaryURL)
+                LinkRow(title: "journipod Diary", systemImage: "book.closed.fill", url: AppInfo.journipodDiaryURL)
             }
 
             // 6 and 2. Credits and copyright

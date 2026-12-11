@@ -1,10 +1,10 @@
 import SwiftUI
 
 /// All app colors live here.
-/// primary: journi Diary main color (#E87A4A).
-/// journi Diary has one brand color. The rest are neutral supporting colors.
+/// primary: journipod Diary main color (#E87A4A).
+/// journipod Diary has one brand color. The rest are neutral supporting colors.
 enum Theme {
-    static let primary    = Color(hex: 0xE87A4A) // journi Diary main color
+    static let primary    = Color(hex: 0xE87A4A) // journipod Diary main color
     static let secondary  = Color(hex: 0xF2B880) // accents, highlights
     static let background = Color(hex: 0xFAF7F2) // screen background
     static let surface    = Color(hex: 0xFFFFFF) // cards

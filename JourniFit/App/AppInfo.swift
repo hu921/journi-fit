@@ -12,7 +12,7 @@ enum AppInfo {
     static let supportEmail: String? = nil          // e.g. "support@journipod.com"
     static let privacyPolicyURL: URL? = nil         // required by App Store Connect
     static let appStoreID: String? = nil            // journipod Fit, after the App Store record goes live
-    static let journiDiaryURL: URL? = nil           // journi Diary App Store link, once it is live
+    static let journipodDiaryURL: URL? = nil           // journipod Diary App Store link, once it is live
     static let exerciseDataURL = URL(string: "https://github.com/yuhonas/free-exercise-db")!
 
     static var reviewURL: URL? {
